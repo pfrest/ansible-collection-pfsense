@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/pfrest/ansible-collection-pfsense/compare/v0.2.0...v0.3.0) (2026-12-31)
+
+
+### Features
+
+* generate modules for pfSense-pkg-RESTAPI v2.11.2 ([#40](https://github.com/pfrest/ansible-collection-pfsense/issues/40)) ([a1d3b35](https://github.com/pfrest/ansible-collection-pfsense/commit/a1d3b3510f7447acb3ba3015b6faae8757881669))
+
 ## [0.2.0](https://github.com/pfrest/ansible-collection-pfsense/compare/v0.1.0...v0.2.0) (2026-11-22)
 
 
